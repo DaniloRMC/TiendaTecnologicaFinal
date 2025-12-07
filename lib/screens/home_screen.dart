@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/product.dart';
 import 'product_list_screen.dart';
+import 'product_management_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -152,6 +153,23 @@ class _HomeScreenState extends State<HomeScreen>
               title: const Text('Perfil'),
               onTap: () {
                 Navigator.pop(context);
+              },
+            ),
+            const Divider(),
+            ListTile(
+              leading: const Icon(
+                Icons.admin_panel_settings,
+                color: Color(0xFF7E57C2),
+              ),
+              title: const Text('Gestión de Productos'),
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const ProductManagementScreen(),
+                  ),
+                );
               },
             ),
             const Divider(),

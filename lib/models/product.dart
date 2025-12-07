@@ -1,5 +1,5 @@
 class Product {
-  final String id;
+  final String? id;
   final String name;
   final String description;
   final double price;
@@ -9,7 +9,7 @@ class Product {
   final double rating;
 
   Product({
-    required this.id,
+    this.id,
     required this.name,
     required this.description,
     required this.price,
@@ -18,6 +18,56 @@ class Product {
     this.isAvailable = true,
     this.rating = 4.5,
   });
+
+  // Convertir Product a Map para Firebase
+  Map<String, dynamic> toMap() {
+    return {
+      'name': name,
+      'description': description,
+      'price': price,
+      'category': category,
+      'imageIcon': imageIcon,
+      'isAvailable': isAvailable,
+      'rating': rating,
+    };
+  }
+
+  // Crear Product desde Map de Firebase
+  factory Product.fromMap(Map<String, dynamic> map, String id) {
+    return Product(
+      id: id,
+      name: map['name'] ?? '',
+      description: map['description'] ?? '',
+      price: (map['price'] ?? 0.0).toDouble(),
+      category: map['category'] ?? '',
+      imageIcon: map['imageIcon'] ?? '📦',
+      isAvailable: map['isAvailable'] ?? true,
+      rating: (map['rating'] ?? 4.5).toDouble(),
+    );
+  }
+
+  // Crear una copia del producto con valores actualizados
+  Product copyWith({
+    String? id,
+    String? name,
+    String? description,
+    double? price,
+    String? category,
+    String? imageIcon,
+    bool? isAvailable,
+    double? rating,
+  }) {
+    return Product(
+      id: id ?? this.id,
+      name: name ?? this.name,
+      description: description ?? this.description,
+      price: price ?? this.price,
+      category: category ?? this.category,
+      imageIcon: imageIcon ?? this.imageIcon,
+      isAvailable: isAvailable ?? this.isAvailable,
+      rating: rating ?? this.rating,
+    );
+  }
 }
 
 // Datos de ejemplo de productos electrónicos

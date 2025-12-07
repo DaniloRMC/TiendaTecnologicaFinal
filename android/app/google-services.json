@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "883907520512",
+    "project_id": "ventasia-20b08",
+    "storage_bucket": "ventasia-20b08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883907520512:android:4c02c78bfc65c0bbd050e5",
+        "android_client_info": {
+          "package_name": "com.example.tarealunestres"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP1nRpMs4neB32Nj743B2h3M9LvIKUieI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883907520512:android:c565182c31bd4b30d050e5",
+        "android_client_info": {
+          "package_name": "com.example.ventasia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP1nRpMs4neB32Nj743B2h3M9LvIKUieI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

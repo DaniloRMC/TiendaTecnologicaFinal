@@ -1,5 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
+// Servicio para interactuar con Firebase Firestore
 class FirebaseService {
   final FirebaseFirestore _firestore = FirebaseFirestore.instance;
 

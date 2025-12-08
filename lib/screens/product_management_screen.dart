@@ -246,7 +246,7 @@ class _ProductManagementScreenState extends State<ProductManagementScreen> {
                       );
                       return;
                     }
-
+                    // Crear o actualizar el producto
                     final productData = {
                       'name': nameController.text,
                       'description': descriptionController.text,
@@ -274,6 +274,7 @@ class _ProductManagementScreenState extends State<ProductManagementScreen> {
                           );
                         }
                       } else {
+                        // Agregar nuevo producto
                         await _firebaseService.addProduct(productData);
                         if (context.mounted) {
                           ScaffoldMessenger.of(context).showSnackBar(
@@ -312,6 +313,7 @@ class _ProductManagementScreenState extends State<ProductManagementScreen> {
     );
   }
 
+  // Parte donde confirmamos la eliminación
   void _confirmDelete(BuildContext context, Product product) {
     showDialog(
       context: context,
